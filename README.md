@@ -1,5 +1,6 @@
-# QEMM5-Serial-Number-Validation
-Validate a Quarterdeck Expanded Memory Manager (QEMM) 386 Version 5 Serial Number.
+# QEMM5 Serial Number Validation & Generator
+
+Generate or Validate a Quarterdeck Expanded Memory Manager (QEMM) 386 Version 5 Serial Number.
 
 Adding support for these versions:
 
